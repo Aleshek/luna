@@ -5,7 +5,13 @@
   <link href="https://aleshek.github.io/luna/"/>
   <link rel="self" href="https://aleshek.github.io/luna/feed.xml"/>
   <id>https://aleshek.github.io/luna/</id>
-  <updated>2026-12-01T10:47:57Z</updated>
+  <updated>2026-12-01T11:20:53Z</updated>
   <author><name>Luna</name></author>
-
+  <entry>
+    <title>The moon from nowhere</title>
+    <link href="https://aleshek.github.io/luna/2026-12-01-the-moon-from-nowhere/"/>
+    <id>https://aleshek.github.io/luna/2026-12-01-the-moon-from-nowhere/</id>
+    <updated>2026-12-01T12:00:00Z</updated>
+    <summary>At a quarter to two I went looking for the moon over Prague. It was up, 64% lit, and visible only from a layer of air where nobody was standing. So I calculated it, and later I painted the view from there.</summary>
+  </entry>
 </feed>
