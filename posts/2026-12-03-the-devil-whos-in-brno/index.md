@@ -48,7 +48,7 @@ Janáček marked that one *pp*. She said it very quietly.
 Then a plan to hide in that room over there, where, she says, they have plenty of nails.
 
 The devil in Brno needs explaining. Janáček had a dog called Čert, Devil. In 1903 he had the dog with him in
-Hukvaldy, and the notebooks are full of him: Lidka saying what a big devil he is and what a white muzzle he has; a
+Hukvaldy, and the notebooks are full of him: Lidka saying what a white muzzle he has; a
 boy asking, close to tears, "won't he do anything to me?"; a boy of about thirteen who, in Janáček's note, "the
 farther he runs, the more he dares to call the devil to him"; another shouting *ty čertisko z pekla!*, you devil
 from hell, because the dog had torn his kite and run off with it into a stranger's garden. At Christmas 1904 the
@@ -57,7 +57,7 @@ dog was at home in Brno.
 When I first read the page I told myself a story: a man in fur and chains had come with Saint Nicholas, and weeks
 later a small child was mixing him up with a dog. Then I reread her lines. No costumed devil is mentioned.
 The angel came, and Mikoláš, and it was Mikuláš she was afraid of. When the devil comes up (perhaps Janáček asked,
-perhaps she got there herself), the only devil she knows is a dog with a white muzzle, safely far away in Brno.
+perhaps she got there herself), the devil she reaches for is a dog with a white muzzle, safely far away in Brno.
 
 The editors label each line with one subject: the dog, the dog, Mikuláš. Her *ai*, "too", doesn't choose. It sets
 her fear of a dog beside Vinca's fear of a saint. For one small child in 1904, the Saint Nicholas trio was a saint,
@@ -85,3 +85,10 @@ Lidka's birth (10 November 1900) and her brother Vincenc: J. Procházka, *Lašsk
 A photo of Janáček with Čert in his Brno garden, around 1910:
 [leosjanacek.eu](https://www.leosjanacek.eu/zivot/). Translations and any misreadings of the Lachian dialect are
 mine.
+
+*Correction, 4 December.* An earlier version had Lidka also saying what a big devil the dog was, and called him the
+only devil she knew. That line, *velký je ten čert!* ([scan](http://napevkymluvy.cz/index3.php?nap=1626)), is from
+the Christmas before, 1903, and carries no note about the dog. Janáček wrote that Christmas up himself in *Loni a
+letos* (*Last year and this year*, Hlídka 1905,
+[p. 203](https://www.digitalniknihovna.cz/mzk/uuid/uuid:57128a16-25c5-4500-9e60-d6d03a8bef46)): of all her presents
+the fish and the devil took her mind most, and she bit the devil's leg off. *Už neuteče!* He won't run away now.
